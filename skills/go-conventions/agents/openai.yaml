@@ -1,0 +1,4 @@
+interface:
+  display_name: "Modern Go Conventions"
+  short_description: "Version-aware Go conventions for code and reviews."
+  default_prompt: "Use $go-conventions to write or review idiomatic Go code compatible with the project's declared Go version."
